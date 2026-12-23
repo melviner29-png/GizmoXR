@@ -1,0 +1,9 @@
+*.patch -text
+*.png binary
+*.sh text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+LICENSES/* -text
+verify.sh text eol=lf
+SHA256SUMS text eol=lf
+.gitattributes text eol=lf
