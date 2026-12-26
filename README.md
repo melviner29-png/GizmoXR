@@ -7,6 +7,37 @@ GizmoXR is an open-source experimental virtual reality project that brings stere
 The Xbox renders the game and streams H.264 video over the local network. A Meta Quest headset receives the video through OpenXR and sends head-tracking information back to the Xbox.
 
 The Windows PC is used for building and deploying the applications, rather than rendering gameplay.
+## 🎮 Quake III Arena VR — Work in Progress
+
+**December 26, 2026 — Experimental gameplay demonstration**
+
+GizmoXR development has expanded beyond SuperTuxKart to include Quake III Arena running directly on Xbox Series X in Developer Mode through a custom UWP port.
+
+### Gameplay demonstration
+
+[![GizmoXR Quake III Arena VR](https://img.youtube.com/vi/iapiheHp0e0/hqdefault.jpg)](https://youtu.be/iapiheHp0e0)
+
+▶️ **[Watch gameplay on YouTube](https://youtu.be/iapiheHp0e0)**
+
+### Currently working
+- Xbox Series X rendering
+- Stereoscopic 3D rendering
+- Real-time OpenXR head tracking
+- Meta Quest 3 streaming
+- Xbox controller support
+- Online multiplayer gameplay
+
+### Under development
+- Performance optimization
+- Latency reduction
+- Image quality improvements
+- HUD scaling and positioning
+
+The Quake III Arena port is currently experimental and is not included in the GX95 public release.
+
+Special thanks to Pieter Levels, the Q3JS project and the ioquake3 community.
+
+---
 
 ## Project preview
 
