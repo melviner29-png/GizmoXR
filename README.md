@@ -7,6 +7,26 @@ GizmoXR is an open-source experimental virtual reality project that brings stere
 The Xbox renders the game and streams H.264 video over the local network. A Meta Quest headset receives the video through OpenXR and sends head-tracking information back to the Xbox.
 
 The Windows PC is used for building and deploying the applications, rather than rendering gameplay.
+## 🎮 SuperTuxKart VR – 30-Kart Race
+
+**December 31, 2026 – Xbox Series X VR Gameplay**
+
+[![GizmoXR SuperTuxKart VR](https://img.youtube.com/vi/_ofQRa04y1Y/hqdefault.jpg)](https://youtu.be/_ofQRa04y1Y)
+
+▶️ **[Watch gameplay on YouTube](https://youtu.be/_ofQRa04y1Y)**
+
+### Demonstrated features
+
+- Xbox Series X rendering
+- 30 simultaneous karts (29 AI opponents)
+- Stereoscopic 3D rendering
+- Real-time head tracking
+- Meta Quest 3 streaming
+- Xbox controller support
+- No gaming PC required during gameplay
+
+---
+
 ## 🎮 Quake III Arena VR — Work in Progress
 
 **December 26, 2026 — Experimental gameplay demonstration**
