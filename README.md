@@ -73,7 +73,32 @@ Both GX95 components have been built from the prepared release source and succes
 | --- | --- | --- |
 | Xbox game and VR sender | [GizmoXR-SuperTuxKart](https://github.com/melviner29-png/GizmoXR-SuperTuxKart) | `40cc2a804` |
 | Meta Quest OpenXR receiver | [GizmoXR-Quest](https://github.com/melviner29-png/GizmoXR-Quest) | `bacf8e8` |
+## Latest Development Progress — December 31, 2026
 
+GizmoXR development has expanded beyond the original GX95 public preview.
+
+### Recent achievements
+
+- SuperTuxKart VR with 30 simultaneous karts
+- Experimental Quake III Arena VR port
+- H.264 and H.265 (HEVC) hardware encoding
+- 1920×1080 and 1984×1116 streaming support
+- Asynchronous GPU readback with triple buffering
+- Reusable frame buffers
+- Synchronized headset tracking
+- GPU rotational reprojection
+- Wired Ethernet and Wi-Fi streaming
+- Experimental controller tracking
+
+### Performance — Quake III Arena GX158
+
+- 45 FPS streaming target
+- Approximately 42 FPS median during sampled stereo gameplay
+- Approximately 71% reduction in median pixel copy time compared with GX157
+
+These results are experimental and may vary with gameplay and network conditions.
+
+The public GX95 source release remains available below. Newer development builds are undergoing testing.
 ## Features
 
 - Stereoscopic VR rendering on Xbox Series X.
