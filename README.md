@@ -65,6 +65,10 @@ Special thanks to Pieter Levels, the Q3JS project and the ioquake3 community.
 
 *Startup interface from the earlier GX88 development build.*
 
+## Headset setup
+
+![GizmoXR Quest 3 wired Ethernet setup and Xbox controller](headset-setup.webp)
+
 ## Current release — GX95
 
 Both GX95 components have been built from the prepared release source and successfully tested together on Xbox Series X and Meta Quest 3.
